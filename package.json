@@ -1,0 +1,20 @@
+{
+  "name": "me.jonghyeon.pixelate",
+  "version": "0.1.0",
+  "displayName": "Pixelate",
+  "description": "Pixel-dot rendering for 3D scenes using a low-resolution RenderTexture, optional 1px outline, and dynamic resolution controls.",
+  "unity": "6000.0",
+  "unityRelease": "4f1",
+  "keywords": [
+    "pixel",
+    "pixel-art",
+    "retro",
+    "rendering",
+    "dot"
+  ],
+  "author": {
+    "name": "Park Jonghyeon",
+    "email": "me@jonghyeon.me",
+    "url": "https://github.com/shapelayer"
+  }
+}
